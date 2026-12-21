@@ -1,0 +1,644 @@
+{
+  "ideas": [
+    {
+      "id": "preference",
+      "topic": "work",
+      "mood": "angry",
+      "middle": "“I would prefer not to.” — Melville’s Bartleby|His employer wants him to check a document.|Bartleby would prefer not to.|~It’s an exquisitely irritating answer.|~If he were ill, you could send him home.|If he hated you, you could have a fight.|~What are you supposed to do with a preference?|~The employer tries asking again.|Same answer.|~Then something happens to the word.|~Prefer.|~The other clerks start saying it.|The employer catches himself saying it.|He’s worried it’s doing something to his mind.|~I think I know why.|~Take an ordinary instruction.|Put that rock up there.|~Now listen to what it sounds like…|Once a preference has got into the room.",
+      "turns": [
+        [
+          "quiet",
+          "I’d prefer you to put that rock up there.|~I’d prefer to sit down.|~There we are.|Two perfectly good preferences.|~Where, exactly, does one of them become an order?"
+        ],
+        [
+          "uneasy",
+          "^Which of us is the employer here?|You can ask.|I can’t say no.|~I’m paid nothing.|~And yet it seems to be you…|Doing all this unpaid work for me."
+        ]
+      ]
+    },
+    {
+      "id": "copies",
+      "topic": "machine",
+      "mood": "reflective",
+      "middle": "Suppose God made the whole thing open source.|Here’s the sun.|Here’s how he did an ear.|~And there it is.|The bit that makes children ill.|~One line.|Anyone could take it out.",
+      "turns": [
+        [
+          "angry",
+          "I’d take it out.|~Somebody would put it back.|Say I’d failed to understand something.|~I fucking dare them to explain it."
+        ],
+        [
+          "quiet",
+          "Suppose I had the page open.|And I couldn’t tell which line it was.|~How long would you give me?|~I’ve given him quite a while."
+        ]
+      ]
+    },
+    {
+      "id": "majority",
+      "topic": "machine",
+      "mood": "curious",
+      "middle": "Put my debts on a blockchain.|A thousand copies of the ledger.|All say I owe you ten.|~Then you come round.|You’ve heard things aren’t going so well.|You tell me to forget it.|~I do.|~A thousand little fuckers don’t.",
+      "turns": [
+        [
+          "reflective",
+          "So you add a line.|Saying I’ve been forgiven.|~Even forgiveness leaves a record of the debt.|~Could you forget it a little more thoroughly?"
+        ],
+        [
+          "warm",
+          "I’d rather owe you the ten.|~We could keep arranging to meet.|So I could give it back."
+        ]
+      ]
+    },
+    {
+      "id": "rehearsal",
+      "topic": "machine",
+      "mood": "uneasy",
+      "middle": "Ask a machine to help with a difficult conversation.|Tell it what the other person’s like.|Every detail you can think of.|~Now let it answer for them.|~Try the apology.|Change the wording.|Try it again.|~You can spend all night doing this.|And eventually they forgive you.|~Well.|The person you described forgives you.",
+      "turns": [
+        [
+          "quiet",
+          "What if the thing you got wrong about them…|Is the thing you owe them an apology for?|~How the hell does it get into the description?"
+        ],
+        [
+          "angry",
+          "Give the other person the same machine.|Let them describe you.|~I’d pay to read that conversation.|~^Would you dare?"
+        ]
+      ]
+    },
+    {
+      "id": "split",
+      "topic": "doubt",
+      "mood": "curious",
+      "middle": "Write down the counting numbers.|Twice, in two columns.|~Pair each number on the left…|With its double on the right.|One gets two.|Two gets four.|Three gets six.|~Everyone on the left gets a partner.|Every even number on the right is taken.|~And I’ve got all the odd ones spare.",
+      "turns": [
+        [
+          "uneasy",
+          "I can do that with days.|If I’ve got forever.|~Work every other day.|~I’d still work forever."
+        ],
+        [
+          "wistful",
+          "You can take away every other day…|And leave me just as many days.|~^Would you let me take your Sundays?|~What a peculiar thing to lose.|Nothing at all, in the arithmetic."
+        ]
+      ]
+    },
+    {
+      "id": "halfway",
+      "topic": "distance",
+      "mood": "wistful",
+      "middle": "Pick a point a little further up.|Halfway there, draw a line.|Another halfway through what’s left.|~Keep going.|~There’s no last line.|Agreed?|~Now the rock rolls straight across the lot of them.|~I know.|The distances add up.|The time can add up too.|~It’s the other way round that bothers me.",
+      "turns": [
+        [
+          "amused",
+          "I can finish a distance with no last halfway mark.|~But give me one quite finite afternoon…|And a choice about what to do with it.|~See you tomorrow."
+        ],
+        [
+          "quiet",
+          "I keep dividing a life like that.|After school.|After the next job.|When there’s a little more money.|~Something crosses the finish line.|~I’d like to be there when it does."
+        ]
+      ]
+    },
+    {
+      "id": "paid",
+      "topic": "work",
+      "mood": "angry",
+      "middle": "If I cook your dinner, it’s a kindness.|If you pay me, it’s a job.|~What if you pay me very badly?|~How much of it is still a kindness?",
+      "turns": [
+        [
+          "uneasy",
+          "If I insist on being paid the difference…|~At what point do I become greedy?|~Is it just before you have to do the cooking?"
+        ],
+        [
+          "warm",
+          "I’d put more on your plate.|Just to be sure.|~Especially the crispy bits.|You can’t have those for money."
+        ]
+      ]
+    },
+    {
+      "id": "sent",
+      "topic": "home",
+      "mood": "wistful",
+      "middle": "Type “I miss you”.|Leave it there a minute.|~The other person sees three dots.|You change your mind.|You delete the words.|~You’ve sent them nothing.|~Have you?|~Before that, they didn’t know you were there.|Now they know you came…|And thought better of it.",
+      "turns": [
+        [
+          "quiet",
+          "There’s an astonishing amount of information…|In the disappearance of three little dots.|~And just enough missing…|To keep somebody awake."
+        ],
+        [
+          "curious",
+          "^Have you ever been on the other end?|Seen those little dots moving?|~That might be the whole letter.|~Just stay there till they stop."
+        ]
+      ]
+    },
+    {
+      "id": "idiot",
+      "topic": "stone",
+      "mood": "angry",
+      "middle": "Imagine it’s your first day here.|An idiot’s got both hands on a rock.|He’s trying to get it uphill.|~You’d ask him why.|~^You might even help him.|While he thought of an answer.",
+      "turns": [
+        [
+          "amused",
+          "That’s how I imagine I got here.|~There’d have been another man.|~Where’s the bastard gone?"
+        ],
+        [
+          "quiet",
+          "Perhaps that’s long enough to become a life.|~The time it takes to think of an answer."
+        ]
+      ]
+    },
+    {
+      "id": "pronoun",
+      "topic": "doubt",
+      "mood": "reflective",
+      "middle": "I keep saying my hands.|My legs.|My head.|~My mind.|~I seem to own quite a lot.|~I can’t find the fellow whose stuff it is.",
+      "turns": [
+        [
+          "curious",
+          "^Whose voice are you reading this in?|~I can’t hear it from here.|~Do I sound tired?"
+        ],
+        [
+          "amused",
+          "I’d like to be there for the reading of the will.|~Who got the bad knee?|~Oh, good."
+        ]
+      ]
+    },
+    {
+      "id": "smoke",
+      "topic": "distance",
+      "mood": "quiet",
+      "middle": "I could murder a cigarette.|Horrible things.|~It’s the seven minutes outside I want.|A reason to be standing there.|~Maybe a little weed instead.|~How do astronauts go outside for a minute?",
+      "turns": [
+        [
+          "curious",
+          "If the sky starts to frighten me…|I can turn my back on it.|~Well.|I was certain I could when I began that sentence."
+        ],
+        [
+          "warm",
+          "Suppose you’re looking down on the whole Earth.|Where exactly would you point…|If somebody asked where you live?|~How small a place would you miss?"
+        ]
+      ]
+    },
+    {
+      "id": "repairs",
+      "topic": "time",
+      "mood": "wistful",
+      "middle": "Imagine every clock in the city…|Running eleven minutes fast.|~Every train leaves eleven minutes early.|Every passenger’s there.|~What would a person with the right time look like?|~Late.|Every fucking day.|~Now suppose the clocks are ambitions.|Marriage by thirty.|Money by forty.|~How would you check the time?",
+      "turns": [
+        [
+          "angry",
+          "It’s quite a trick.|Set a deadline nobody agreed to.|~Then let everyone see…|How worried everyone else is about missing it."
+        ],
+        [
+          "quiet",
+          "^How old were you supposed to be…|When you got to the good bit?|~Whoever gave you that number…|Did you ask to see their clock?"
+        ]
+      ]
+    },
+    {
+      "id": "gate",
+      "topic": "doubt",
+      "mood": "uneasy",
+      "middle": "Kafka leaves the door open.|~That’s the bit I can’t get past.|~A man from the country wants in.|There’s a doorkeeper in front of the Law.|Can he go in?|~Maybe later.|~The man looks through the opening.|The doorkeeper even dares him to try.|There are worse ones further in.|~Then he gives the man a stool.|~A stool.|~How thoughtful.|How fucking final.|~The man sits down.|Years go by.|He tries bribing the doorkeeper.|The doorkeeper accepts the lot.|~So the man won’t think…|There was anything else he could have tried.|~By the end he knows the fleas in the collar.|He asks the fleas to put in a word.|~Just before he dies he asks…|Why hasn’t anybody else come?|~That entrance was his alone.|Now the doorkeeper’s going to shut it.",
+      "turns": [
+        [
+          "angry",
+          "I keep wanting to shout at him.|Get up.|Walk through.|~Easy to say from here.|~^What have you been wanting to shout at me?"
+        ],
+        [
+          "reflective",
+          "At the beginning I was afraid of the doorkeeper.|~Now I’m afraid of the stool.|~How long would you wait standing up?|~How long if somebody made you comfortable?"
+        ]
+      ]
+    },
+    {
+      "id": "melody",
+      "topic": "time",
+      "mood": "uneasy",
+      "middle": "Da da…|~No.|It goes up at the end.|~Da da…|~Fuck it.|~John Stuart Mill worried we’d run out of tunes.|~He’d been having an awful time.|He’d spent years wanting to change the world.|Then one day he asked himself…|Suppose it’s done.|Every change I want.|All at once.|~Would I be happy?|~And the answer came straight back.|~No.|~I wish he’d given himself a minute.|~Anyway, a little later…|He hears some music by Weber.|And it’s lovely.|He can still feel that.|~Thank Christ.|~How many arrangements of notes can there be?|~That’s where his mind goes.|The poor fucker.|~The minute he gets some pleasure back…|He starts working out how long it’ll last.|~What time is it?|~Oh.|~@melody Da da da…|~Down.|It goes down.",
+      "turns": [
+        [
+          "quiet",
+          "There’s still a bit missing.|I know exactly how it isn’t supposed to go.|~I could sit and listen to you…|Getting it wrong all afternoon.|~And the instant you got it right…|I’d know.|~Where the hell am I keeping it?"
+        ],
+        [
+          "reflective",
+          "You get to the end of a lovely song.|What’s the first thing you want?|~The same fucking song.|~I’d have liked to tell him that.|~It might have helped.|~Imagine hearing it again.|Knowing which bit was coming.|~I’m trying to work out…|Where I’ve gone wrong with the hill."
+        ]
+      ]
+    },
+    {
+      "id": "colourPhi",
+      "topic": "choice",
+      "mood": "curious",
+      "middle": "Red.|~A little to the right of it…|~Green.|~Two lights.|One flashes, then the other.|~Get the timing right|and you can see a single dot travelling.|~It changes colour on the way.|~Dennett gets into this in Consciousness Explained.|~How the hell did it know to go green|halfway across?|~It hadn’t got there yet.|~Well.|You could wait for both flashes.|Edit the film.|Then show it to me.|~Or show me what happened|and quietly doctor my memory afterwards.|~I’d swear to the same journey either way.|~Dennett wants to know|where I’ve put the bloody cinema.|~I keep putting one in|every time I use the word “me”.|~Let me try something.|~^I want you to leave|~your hand where it is.",
+      "turns": [
+        [
+          "uneasy",
+          "For a little while there…|~Was I asking you to go?|~Suppose I’d let you wait a whole minute|for the rest of it.|~At what point would I owe you an apology?|~@handword I think I might owe you one now."
+        ],
+        [
+          "quiet",
+          "What did you feel|just before you got to “your hand”?|~You can tell me.|~Actually, you can’t.|~Good.|~There’s an answer I’d have had a hard time with.|~Relief."
+        ]
+      ]
+    },
+    {
+      "id": "colony",
+      "topic": "machine",
+      "mood": "amused",
+      "middle": "Imagine being delighted to see someone|and trying to get the hell away from him.|~At exactly the same time.|~Aunt Hillary manages it.|~She’s in Gödel, Escher, Bach.|Hofstadter gives her a friend.|~Dr. Anteater.|~She’s an ant colony.|~He comes to visit.|The ants smell him.|Panic.|~Quite reasonably.|He eats ants.|~Aunt Hillary adores him.|~It’s the running about that gets me.|Somewhere in all that running about|there’s a perfectly good conversation.|~I keep wanting one ant to stand still.|~Just one.|~“Excuse me.|What are we saying?”|~I don’t see how you’d tell her.|~She’d have to go back to running|for the rest of the sentence to come out.",
+      "turns": [
+        [
+          "uneasy",
+          "A company announces|it’s delighted to be restructuring.|~I’ve often wondered exactly where|in the building|that delight is felt.|~I think I’ve been looking on the wrong floor.|~It might take every last person in the place|being scared shitless|~to say “delighted”."
+        ],
+        [
+          "warm",
+          "^What are we saying?|~You over there.|Me down here.|All this coming and going.|~I’ve decided it’s quite a long word.|~@syllable I hope somebody’s waiting|for us to finish it.|~I’d hate to be halfway through a hello|and find we’d made them walk away."
+        ]
+      ]
+    },
+    {
+      "id": "camel",
+      "topic": "work",
+      "mood": "reflective",
+      "middle": "The camel kneels.|~That bothers me more than the load.|~In Zarathustra, I mean.|Nietzsche gives the spirit three shapes.|~A camel.|A lion.|A child.|~I’d remembered the poor camel|having things piled on its back.|~Read it again.|~It asks.|~What’s the heaviest thing you’ve got?|~Oh, I know that feeling.|~A room full of people.|Someone mentions a job nobody wants.|~There’s a beautiful little silence.|~^Do you ever feel your mouth opening?|~The lion can say no.|It has to fight a dragon for the privilege.|~Every scale on the bastard says “Thou shalt”.|~I thought that would be the end of it.|Get rid of the dragon.|Go home.|~But the lion can’t invent a new value.|~For that he wants a child.|~“a game, a self-rolling wheel” — Nietzsche",
+      "turns": [
+        [
+          "amused",
+          "A self-rolling wheel.|~Would you look at the state of mine.|~I’d like the child to have it for an hour.|~I can see him doing it, too.|~First thing he’d do|is find out how fast it goes downhill.|~He’d run after it.|~I’d forgotten you could run after a thing|because you wanted another go."
+        ],
+        [
+          "quiet",
+          "I’m back in that room.|~The job’s still going.|~I’ve kept my mouth shut.|~Somebody else has put their hand up.|~Oh, that’s horrible.|~I was prepared to lose the work.|~@relief I’d quite like them to have asked me twice."
+        ]
+      ]
+    },
+    {
+      "id": "onion",
+      "topic": "doubt",
+      "mood": "curious",
+      "middle": "How much weight do you suppose an onion could take?|~By the green bit.|~Grushenka tells this story in The Brothers Karamazov.|~A woman dies.|Ends up in a lake of fire.|~Her guardian angel’s going through her life.|There must be something.|~And there is.|Once, she gave a beggar woman an onion.|~God lets him use it.|If he can pull her out with that onion|she can go to Paradise.|~I love how careful he is.|~Easy.|Easy, now.|~She’s nearly out.|~Then the others catch hold of her.|They’d like to come too.|~She starts kicking.|Says it’s her onion.|~It breaks.|~“So the angel wept and went away.” — Dostoevsky|~I keep going back a second.",
+      "turns": [
+        [
+          "uneasy",
+          "Before she kicked.|~All those people hanging on to one another.|~It was holding.|~The fucking thing was holding.|~I’d have asked the man below me|how much he weighed.|~Very politely.|~It would have sounded like concern."
+        ],
+        [
+          "warm",
+          "I’ve got the wrong woman.|~Where’s the one who was going to make supper?|~It was her onion.|~It became hers the moment she took it.|~Now even God’s come round|to borrow it off her.|~@peel I hope she’d already eaten."
+        ]
+      ]
+    },
+    {
+      "id": "slits",
+      "topic": "distance",
+      "mood": "reflective",
+      "middle": "I want a little more light.|~Give me something opaque.|~Yes, I know.|~In The Fabric of Reality|David Deutsch has you looking at a screen.|~A laser.|Four narrow slits in a barrier.|~Pick a particular dark patch on the screen.|~Cover two of the slits.|~The patch lights up.|~Uncover them.|~Dark again.|~Mind you, I picked the spot very carefully.|~Here’s what kept me up.|~Send the photons through one at a time.|Wait while the little specks accumulate.|~You still get the interference pattern.|~What’s doing the interfering?|~Deutsch takes you from there|to what he calls shadow photons.|Other universes.|~That’s his reading of it.|~I only wanted you to see that bit of darkness.|~Look how much has to be going on|to keep it there.",
+      "turns": [
+        [
+          "quiet",
+          "There’s a question I hate.|~“What did you get done today?”|~You could spend the whole day|keeping something from happening.|~A leak.|A quarrel.|The worst five minutes of somebody’s life.|~At six you come home.|~@nothing Absolutely nothing happened.|~How do you show them?"
+        ],
+        [
+          "wistful",
+          "I’m trying to keep the other worlds out of it.|~I lasted about three seconds.|~There’s a hill I walked past.|~I’ve gone some way down the road by now.|~I wonder if I turn round.|~Just once.|~I’d like to think this bothered me|even when I was free of it."
+        ]
+      ]
+    },
+    {
+      "id": "replacement",
+      "topic": "machine",
+      "mood": "curious",
+      "middle": "I think I’d like to be replaced.|~Gradually, if that’s all right.|~Kurzweil tries this on himself|in The Singularity Is Near.|~In his head, I mean.|~Make a perfect copy of Ray.|~Ask the copy.|He remembers being Ray.|~Ask the original.|He might not even know you’ve done it.|~Now do it a different way.|~Replace a tiny bit of his brain.|Give the new bit the same job.|Let him carry on talking.|~Another bit.|~Still here?|~Still here.|~Keep going.|~You could end up with the same arrangement|you had in the copy.|~This time there’s no other fellow|sitting beside him.|~I’m trying it with the staff.|~One man leaves the office.|Shows the new chap how everything works.|~Another retires.|~Years go by.|~Nobody who made the decision still works there.",
+      "turns": [
+        [
+          "amused",
+          "The decision’s doing very well.|~Every Thursday morning|some poor bastard goes downstairs|to print a report nobody reads.|~I’d like to have lunch with him.|~I think he’s discovered how to live forever.|~It’s just that the wrong thing’s managed it."
+        ],
+        [
+          "quiet",
+          "Who owes you the apology?|~Suppose the firm did something dreadful to you.|~They’ve changed every employee.|Every chair.|Even the name over the door.|~They’ve still got your address.|~I know because|@handover the bill found you all right."
+        ]
+      ]
+    },
+    {
+      "id": "handles",
+      "topic": "weight",
+      "mood": "reflective",
+      "middle": "“Everything has two handles” — Epictetus|~One you can carry it by.|One you can’t.|~Take your time.|I’ve been round the back of this thing.|~He means, say, your brother wrongs you.|~Try picking that up by the injustice.|Heavy, isn’t it?|~Now try it by the fact|you grew up together.|~It’s rather good advice.|~I’d want to know which brother|sent me the book.|~Somebody pinched Epictetus’s iron lamp.|~He decides he’ll get a clay one tomorrow.|~Very composed.|~I went back a few lines.|~He heard a noise.|~He rushed to the window.|~I’m so pleased he rushed.|~There’s a fragment about that first fright.|Even a wise man can go pale|before he’s had a say in it.|~Then he can decide|whether to believe what the fright is telling him.",
+      "turns": [
+        [
+          "warm",
+          "I’ve been trying to get good at that.|~There’s a moment when this stone|starts coming back at me.|~My whole body says|please.|~I don’t know who to.|~I think I’ll let it have that moment.|~We can discuss theology afterwards."
+        ],
+        [
+          "uneasy",
+          "^Suppose it was you at the window.|~And I was the one with the lamp.|~Tomorrow I turn up with a copy of Epictetus.|~Open at the bit about brothers.|~I can’t think of a more disgusting thing to do.|~@clay I’d better bring the lamp."
+        ]
+      ]
+    },
+    {
+      "id": "spades",
+      "topic": "doubt",
+      "mood": "curious",
+      "middle": "Six of spades.|~^What colour was it when you read that?|~I never said.|~There’s an experiment Kuhn liked.|Bruner and Postman did it.|Show people playing cards.|Very briefly at first.|~Slip in a red six of spades.|~Some people can give you a perfectly ordinary card.|~Right number.|Quietly fix the suit.|Or fix the colour.|~Somebody even managed purple.|~That’s a hell of a negotiation|to have behind your own back.|~Leave the card there longer.|Eventually it can get quite uncomfortable.|~You know something’s wrong.|You can’t quite say what.|~Kuhn’s interested in that interval.|~It might take years in a laboratory.|~I keep thinking about the word “wrong”.|~What would have to happen|to get you to suspect the pack?",
+      "turns": [
+        [
+          "uneasy",
+          "For instance.|~Suppose I was trying to get this stone|down the hill.|~Slowly.|Without letting it run away with me.|~Same hands.|Same place.|Exactly this much effort.|~^What have you been helping me do?|~@downhill I can’t remember which way it was going|when I put my hands on it."
+        ],
+        [
+          "reflective",
+          "A man dreads going to work.|~There’s something the matter with him.|~Everybody in the building dreads going to work.|~I can feel the sentence changing.|~Did you feel it?|~How many people have to be miserable|before you’re allowed to examine the building?"
+        ]
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "id": "lamp",
+      "topic": "machine",
+      "mood": "curious",
+      "middle": "I keep thinking about a light they left on.|At Cambridge.|~They had a coffee pot in a corridor.|Up several flights of stairs for some of them.|~You’d make the trip.|And some bastard had finished it.|~So in 1991 they pointed a camera at it.|Wired it up under the floor.|A picture on their screens.|Grey.|About three times a minute.|~A couple of years later…|They put it on the web.|The first webcam.|~There’s a little note on the page.|Sometimes the room was dark.|@lamp They tried to leave a lamp on.|So you could see the pot.",
+      "turns": [
+        [
+          "warm",
+          "By then you could be anywhere.|You weren’t going to get any coffee.|~They left you a light on anyway."
+        ],
+        [
+          "uneasy",
+          "How often do you think people checked?|~For a change in the level.|Some evidence somebody was there.|~^I wonder what you check for."
+        ]
+      ]
+    },
+    {
+      "id": "leavitt",
+      "topic": "distance",
+      "mood": "reflective",
+      "middle": "Suppose there’s a light in the dark.|~How far away is it?|A candle close by.|A great fire miles away.|~Henrietta Leavitt had photographs of stars.|Some of them brightened and faded.|Cepheids.|Over and over.|~She chose a little crowd of them.|In the Small Magellanic Cloud.|Far enough away…|To be practically the same distance from us.|~Now she could compare them.|~The brighter ones took longer.|To go through a whole cycle.|~Think what that gives you.|Once you’ve got the scale right.|A star of that kind somewhere else.|~A way to tell how bright it really is.|Just by waiting.",
+      "turns": [
+        [
+          "curious",
+          "Compare that with how bright it looks.|And there’s your distance.|~I wish I could do it with voices.|~Some people go quiet so gradually."
+        ],
+        [
+          "wistful",
+          "You spend all night watching a light.|It brightens.|It fades.|It’s back exactly where it started.|~And you’ve measured an enormous distance.|~I find that very encouraging."
+        ]
+      ]
+    },
+    {
+      "id": "linen",
+      "topic": "home",
+      "mood": "uneasy",
+      "middle": "Kafka wanted Max Brod to burn his papers.|There’s a note.|~He tells him where to look.|In his desk.|The bookcase.|~The linen cupboard.|~That’s the bit I can see.|The folded sheets.|A bit of paper sticking out.|~He wanted the pages burnt unread.|Brod was his friend.|He kept them.|~It’s how we got The Trial.|~I’ve been grateful to him for years.|~I’m trying to imagine asking you.",
+      "turns": [
+        [
+          "quiet",
+          "Here’s everything I’ve ever thought.|~^Could you get rid of it for me?|~You’d read a bit first.|~I’d have chosen you very carefully."
+        ],
+        [
+          "angry",
+          "I’m entitled to one person in the world…|Who’ll do as I bloody well ask.|~Even if I’ve written something beautiful.|~Especially then."
+        ]
+      ]
+    },
+    {
+      "id": "comments",
+      "topic": "machine",
+      "mood": "curious",
+      "middle": "There’s an early internet document I rather like.|~April, 1969.|Steve Crocker.|RFC number three.|~They’re working out how to write notes…|About the network they’re building.|~What can go in a note?|~A suggestion.|A half-formed idea.|A philosophical position, if you like.|~A question.|No attempt at an answer required.|~Minimum length…|~One sentence.|~He gives two reasons.|Writing something down makes it look authoritative.|And people are embarrassed to circulate unfinished ideas.|~So he writes down…|In a document with a number…|That a document with a number…|Doesn’t make you an authority.|~Request for Comments.|~I keep thinking about those three words.",
+      "turns": [
+        [
+          "reflective",
+          "You give somebody a conclusion.|They have to decide whether you’re right.|~Give them an unfinished sentence…|~Did you feel it?|~That tiny urge to finish it for me?"
+        ],
+        [
+          "quiet",
+          "^If you could leave one sentence here…|For the next poor bastard who comes along…|What would it be?|~Take your time.|~I’ve been trying to write it since you arrived."
+        ]
+      ]
+    },
+    {
+      "id": "leftovers",
+      "topic": "money",
+      "mood": "amused",
+      "middle": "Mushrooms, I think.|And a disgraceful amount of cheese.|~Cold.|Standing in front of the fridge.|~He wanted two large ones.|That’s the bit I’d forgotten.|~The fellow who paid ten thousand bitcoins for pizza.|In 2010.|~His post’s still there.|He wanted some left over for the next day.|~He lists the things he likes.|Onions.|Peppers.|He’s a bit worried about fish.|~Then there’s a gap.|~He comes back to ask…|Has he offered too little?|~God, I like being there for a second.|~When ten thousand might not be enough.|~A few days after the first post…|He gets his pizza.|~How much would that be now?|~No, don’t.|~I was enjoying the cold slice.|~Why does it keep getting more expensive?|~He finished eating it years ago.",
+      "turns": [
+        [
+          "uneasy",
+          "I could do that with an hour.|Take one you spent somewhere ordinary.|Waiting for a bus.|~Work out the best possible use of it.|Give me another ten years of information.|~^I could make you feel sick…|About practically any afternoon you’ve ever had."
+        ],
+        [
+          "warm",
+          "I’d leave one piece.|~Then I’d cut a little strip off it.|Just to straighten up the edge.|~@slice It’s very difficult getting that edge straight.|~I hope he managed it.|~I’d like to think he opened the fridge…|And was pleased with what he’d put away.|~For the future."
+        ]
+      ]
+    },
+    {
+      "id": "privacy",
+      "topic": "machine",
+      "mood": "curious",
+      "middle": "Would you mind shutting the door?|~There isn’t one.|~Odd.|I was quite sure there was.|~I’m picturing an office at MIT.|Joseph Weizenbaum’s.|~He wrote a program called ELIZA.|One version played therapist.|It could pick up something you’d typed…|And turn it into a question.|~I hate my work.|What makes you say you hate your work?|~That sort of thing.|~Weizenbaum tells this story about his secretary.|She’d seen him working on it for months.|She sits down to talk to it.|~A few exchanges in…|She asks him to leave the room.|~What did she want to tell it?|~Christ.|~Listen to me.|~I’ve been in that room ten seconds…|And I need throwing out as well.|~You’d shut the door to write in a diary.|~Nobody thinks the diary’s alive.|~I’m getting rather fond of that woman.",
+      "turns": [
+        [
+          "quiet",
+          "^If somebody came up behind you now…|Would you tilt the screen away a bit?|~I wonder what you’d be protecting.|~There isn’t a word of yours on it."
+        ],
+        [
+          "uneasy",
+          "I hate my work.|~You see, I was giving an example.|~What makes you say you were giving an example?|~Oh, that’s very good.|~@door Shut the bloody door."
+        ]
+      ]
+    },
+    {
+      "id": "hiss",
+      "topic": "distance",
+      "mood": "curious",
+      "middle": "That little noise.|~I was going to ask if you could hear it.|I’ve just caught myself making it.|~Through my teeth.|~There were two pigeons living in an antenna.|A great big horn in New Jersey.|~Penzias and Wilson were trying to account for…|A little extra noise in the receiver.|They kept getting it all over the sky.|~And there, inside the horn…|Pigeon shit.|I could have been a scientist that afternoon.|~I’d have said we should clean it.|~They got the birds out.|Cleaned the thing.|~Still there.|~Some of the oldest light in the universe.|Stretched out to microwaves.|~The cosmic microwave background.|~I wonder how long it took.|~To get the shit off.|~I’ve lost all interest in the beginning of time.|~Did one of them hold the ladder?|~Did they have to sign for a bucket?",
+      "turns": [
+        [
+          "reflective",
+          "I keep trying to write the invoice.|~One afternoon’s labour.|Materials.|~Attempted removal of the early universe.|~Unsuccessful.|~If they pay for unsuccessful removals…|~I’m owed a fucking fortune."
+        ],
+        [
+          "quiet",
+          "@hiss I wonder where the pigeons went.|~There’s a nest somewhere, I imagine.|Bit of wire.|Couple of sticks.|~They get all that in place.|~And something enormous comes along…|With very definite ideas about cleanliness.|~Sorry.|~I’ve been thinking about the gods again."
+        ]
+      ]
+    },
+    {
+      "id": "gold",
+      "topic": "distance",
+      "mood": "warm",
+      "middle": "Think of somebody.|~Hang on.|I was going to say somebody in particular.|~Too late, I suppose.|~How quickly they turn up.|~In 1977 we sent two records into space.|One on each Voyager.|~A kiss.|Music.|People saying hello.|~There’s a woman on there thinking.|~Ann Druyan.|She helped put the record together.|~They recorded signals from her brain.|From her heart as well.|For an hour.|~She tried to think about human history.|~She’d just fallen in love with Carl Sagan.|~Can you imagine trying to get through…|The whole of the Roman Empire…|Under those circumstances?|~Carthage.|~His mouth.|~Sorry.|Carthage.|~That’s me, by the way.|I’ve no idea how far she got.|~Where was I?|~^That person I brought up a while ago…|~Where did they go while I was talking?",
+      "turns": [
+        [
+          "wistful",
+          "Did they stay for the whole thing?|~Somewhere just behind the Romans?|~There ought to be a word for that.|~Sitting through an entire conversation…|With somebody who isn’t there."
+        ],
+        [
+          "quiet",
+          "Suppose there was a way to tell…|The very instant somebody thought of you.|~A slight warmth in one ear.|~I think I’d spend the first day…|Being quite delighted.|~And the first night…|With both hands over my ears.|~Trying to keep them warm."
+        ]
+      ]
+    }
+  ],
+  "followups": {
+    "afternoon": "I’ve been trying to remember a number.|~1,920,000.|~Yes.|~The Ethereum hard fork.|July 2016.|~Somebody had found a way|to drain ether from The DAO.|~Steal it, I was going to say.|~Well, there we are.|I’ve held a whole trial in a verb.|~The fork let people claim their ether back.|~Some miners kept going on the original chain.|That became Ethereum Classic.|~No, hang on.|~1,919,999.|~That’s the one I wanted.|The last block they had in common.|~What a luxury.|You can give somebody directions|to the last page of your shared history.|~I can almost do that with you.|~There was a bit of hill.|I asked you if it was far enough.|~Right there.|~Let one of me sit down.|~I’ll do the rest.|He can have the afternoon.|~I’m quite happy for him.|~I am.|~It’s just occurred to me|there’d be two of you as well.|~^What the hell are you two talking about?",
+    "bedside": "I can get us out of Spinoza.|~I think.|~Give an AI everything.|Every atom in your hand.|Everything you’ve ever wanted.|Even the things you wanted|to be seen refusing.|~It gets one question.|~Will you push in the next ten seconds?|~It has to show you the answer first.|~Suppose you do the opposite.|~There.|~I was so bloody pleased with that.|~You could do it with a lamp.|Ask the machine if the lamp will light.|Wire it up so that NO switches it on.|YES switches it off.|~I’ve just secured the freedom of a bedside lamp.|~Hang on.|~Suppose the machine’s job is to get you to push.|~It says you won’t.|~You prove it wrong.|~It gets a push.|~I wonder how often I’ve done that to you.|~^I’d like you to stay a bit longer.|~I could’ve just said that.",
+    "candle": "A folded bit of paper, perhaps.|~There’s a little file you can leave on a website.|robots.txt|~Directions for the things that come to read it.|You can ask them to leave certain pages alone.|~Which means telling them where to look.|~In the desk.|The bookcase.|~The linen cupboard.|~Oh, Max.|~I know what I’d ask an AI for.|I’d be very severe about it in public.|~The end of The Castle.|~One sentence would do.|~There’s a woman reading by candlelight.|She starts to say something to K.|~And the manuscript breaks off.|~I could give a machine the whole book.|Ask it what she said.|~Imagine the nerve.|Taking a dead man’s pen out of his hand…|~“Move over a bit.”|~“You’re in my light.”|~Oh.|~That was me.|~^Would you do something for me?|~If you ever read it…|~Please don’t let her say that.",
+    "mirror": "I’ve got it.|~A mirror.|~One of those little lights Galileo saw.|Io.|~It kept turning up late.|~I love that.|A moon with a reputation for poor timekeeping.|~Rømer was timing its eclipses.|For a while the gaps kept getting longer.|~Each time Io came back into the light|we were a little further away.|The news took longer to reach us.|~It’s the going dark I keep thinking about.|Io’s gone into shadow.|There’s still a bit of sunlight on its way here.|~Now, if we had a very large mirror|five light-minutes out…|~Facing this bit of mountain.|~Ten minutes after we saw the sea|we could watch ourselves see it.|~Oh, it’d have to be there already.|~You’d have to know in advance|which minute you’d want back.|~I can remember saying “There.”|~I’m trying to remember the colour of the water.|~I was so busy wondering if you’d seen it.",
+    "rooms": "There used to be two of them.|On the internet.|Bent all to hell.|~You had to type them to prove you were human.|~The old reCAPTCHA.|~One word it knew.|The other was a bit of print|a machine had trouble reading.|~Give the same scrap to enough strangers…|See what they make of it.|~Somewhere a book gets a word back.|~I’ve got a little job for you.|~Five slips of paper.|Five people in five rooms.|Copy what’s in front of you.|~I’ll have the first one.|I copy “I”.|~The next chap gets “would”.|~^You can have “prefer”.|~Funny.|I was going to give you a choice.|~Somebody else does “not”.|The last one does “to”.|~Pay everybody.|Check the spelling.|Excellent work all round.|~Now read the sentence.|~Every one of us did exactly as we were told.|~Who refused?|~I’d quite like to meet the others.|~I wonder if that’s allowed.",
+    "eleven": "I’ve been doing some sums.|~About Mill’s tunes.|~Give me eight pitches.|Four little notes, all the same length.|You can use a pitch as often as you like.|~Sixty-four ways to play the first two.|Sixty-four for the last two.|~Four thousand and ninety-six little tunes.|~I could write a program|that plays every last one of them.|~Make it open source.|See what people do with it.|~Oh, here’s a change from you.|~You’ve added one line.|A comment.|The machine skips right over it.|~“Play this one first.”|~I’d play that one first.|~I’d play it two or three times.|I’d be trying to work out|what you liked about it.|~You realise what a coward I’ve been.|~I can send you the lot.|If you hate my favourite|I’ve got four thousand and ninety-five places to hide.|~All right.|~Number eleven.|~^Would you mind facing the other way|while it’s on?"
+  },
+  "walks": [
+    {
+      "id": "shirt",
+      "topic": "choice",
+      "steps": [
+        [
+          ["curious","How many words would it take|to get me out of here?|I’ve been given a very short one|for staying.|~Push.|~Oh, I could make a day of it.|~Push.|Don’t.|Don’t.|Push.|~There’s tomorrow on a strip of paper."]
+        ],
+        [
+          ["amused","A little catalogue of eternities.|~One row for each possible life.|A box for every morning.|A tick means I push.|A blank means I stay in bed.|You’ll forgive the bed.|~If I’m inventing the entire fucking universe|I’m having a bed.|~Number the rows.|One, two, three, on and on.|~Put me down for the one with Sundays off."]
+        ],
+        [
+          ["reflective","Cantor’s going to spoil this.|First morning.|Look at the first life.|~If there’s a tick, leave a blank.|If there’s a blank, put a tick.|Second morning, second life.|Same little act of disobedience.|~Go diagonally down the page like that.|~A new life.|~Which row is it on?"]
+        ],
+        [
+          ["curious","It can’t be the first.|We disagreed on the first morning.|~Can’t be the second.|Pick a number.|Any number.|~The life with that number and I|have an appointment.|~On that particular morning|one of us stays in bed.|The other goes to work.|Every row has its morning.|~We’ve left out an entire eternity."]
+        ],
+        [
+          ["amused","For a moment there I felt free.|~I ought to mention|I’ve followed your instructions to the letter.|~Look at the square.|Do the opposite.|~A cheap machine could do it.|I’d still have to go in.|~In case the bastard developed a will|and did what it was told.|~Originally, I mean."],
+          ["uneasy","I was just about to tell you|you could change your life.|~What a lovely few seconds those were.|~All I’ve shown you is a fault|in the way I keep the books.|~That contrary little life of mine…|~Give anybody the list and the rule.|~They can tell you what I’ll do|on my ten millionth morning.|~I could’ve stayed in bed."]
+        ],
+        [
+          ["quiet","Perhaps God doesn’t keep lists.|I always imagine a little office.|~I’d like him to have a drawer|with a rather stiff handle.|~Every time I do something particularly awful|he’d have to get up|and put his foot against the cabinet.|~It would be a small comfort, actually.|~That somewhere in the world|I’d caused that much inconvenience."]
+        ],
+        [
+          ["curious","Can a prayer go to the wrong address?|~Suppose we get rid of the office.|~Everybody gets the prayer.|Everybody keeps a copy.|~A million little gods.|~Nobody can quietly file it away.|Nobody can say it never came.|~It’s a very good system.|~Whose turn is it to go round?"]
+        ],
+        [
+          ["uneasy","There’s a woman on her kitchen floor.|~Sorry.|That’s what’s in the prayer.|~I’d been worrying about the delivery.|~Everybody can see the other people|who’ve received it.|~I think I’d have a quick look|to see how close they were.|~God, that was quick.|I’d already found somebody nearer."],
+          ["reflective","Imagine the first person to answer a prayer.|~He gets a coat on.|Finds out which house it is.|~The other gods see the answer.|~Next time, somebody says…|~He’s rather good at that.|~By Friday he’s getting up at six.|~By the end of the month|he needs permission to take Sunday off."]
+        ],
+        [
+          ["wistful","There’s a peculiar way a job begins.|~You do a thing once|because you happen to be there.|You do it twice|because you know how.|~The third time, you’re away.|Somebody asks why it hasn’t been done.|~^Was there a day like that for you?|~I wonder if I offered to help."]
+        ],
+        [
+          ["curious","Why do we iron shirts?|~I know what an iron does.|~I’m trying to find the first man|who was inconvenienced by a crease.|~There must have been a morning|when two people turned up for work.|One had got up twenty minutes earlier|to get every trace of sleep|out of his clothes.|~I can see which one I’d give the job to.|~Fuck."]
+        ],
+        [
+          ["quiet","You know where a shirt creases first?|~Just here.|Inside the elbow.|~Bend your arm to pick up the iron.|~There it is.|~You could spend the whole morning|passing the crease from sleeve to sleeve.|I’d love to watch that with you.|~I’d love to have a morning to waste."],
+          ["warm","I’d iron the back of yours for you.|~It’ll crease again on the bus.|~That bit between the shoulders.|~You can’t see it.|It’ll be against a chair all day.|~I seem to have lost the argument.|~Give it here.|~I’d like you to go in feeling good."]
+        ]
+      ]
+    },
+    {
+      "id": "supper",
+      "topic": "distance",
+      "steps": [
+        [
+          ["warm","Have you eaten yet?|~I’m serious.|~On the other side of your hand|there’s an entire body|I’ve given very little thought to.|I’ve been quite particular about one finger.|~God knows when you last had anything.|~I’d be embarrassed if you said no.|~That’s the extent of my hospitality."]
+        ],
+        [
+          ["curious","“Have you eaten yet?”|~We’ve sent that question to the stars.|Twice.|~On the gold records.|Voyager.|Fifty-five languages.|There’s a greeting in Amoy.|Asks how everybody is.|Asks if they’ve eaten.|Invites them round if they’ve got time.|~If they’ve got time."]
+        ],
+        [
+          ["amused","Imagine being the first creature|to find out that there’s life elsewhere.|~You’ve taken the thing to pieces.|You’ve worked out how to play it.|~The best minds on your planet|are trying to establish whether you’ve had lunch.|~You may never have had a mouth.|~How much would you need to know|to hear the kindness in that question?"]
+        ],
+        [
+          ["reflective","You could start with a stomach.|~Show them an empty one.|~Give them a table.|A man with a plate of food.|~Go on.|What’s missing?|~Another plate.|~Christ, this is difficult.|~All the food on one plate.|~Now let him notice the second one."],
+          ["quiet","There’s a kiss on that record too.|~What would they make of that?|~Record a door closing.|~I could tell you how big the room was, perhaps.|Whether the door was made of wood.|~Did somebody leave?|~Did somebody finally get home?|~All you’ve got is the noise.|~Play them the kiss again."]
+        ],
+        [
+          ["wistful","There’s a much more indecent thing on that record.|~A woman thinking.|~Ann Druyan.|They recorded her brain waves.|~She’d spoken to Carl Sagan by phone.|Two days earlier, she said.|~They’d finally said it.|They were in love.|~And now she had an hour|to think about all of human history."]
+        ],
+        [
+          ["amused","^What would you think about?|I’d start well.|~Fire.|The wheel.|~Did my voice sound funny?|~Agriculture.|~Did he say it first?|~All those people dragging stones across Egypt.|~Did I say it back too quickly?|~It’s a fairly accurate record|of the whole of human history."]
+        ],
+        [
+          ["curious","She wondered whether somebody, one day,|might work out what she’d been thinking.|~Imagine they can.|~They get his name.|They get his voice.|~They get the exact feeling|of waiting for him to say it.|~Hang on.|~If they get the exact feeling…|~Whose turn is it to be in love with Carl Sagan?"]
+        ],
+        [
+          ["uneasy","I was going to call that a translation.|~Make a machine that translates pain.|~I put my hand in here.|You put your hand in there.|~How good should the translation be?|~I’m quite keen to be understood.|~Right up to the point|where you start looking for somewhere|to put your hand."],
+          ["reflective","How little would I have to send|to give you an entire afternoon?|~A smell, possibly.|~Or the first four notes of something.|~A machine takes your head apart.|Years of work.|~Some bastard in a passing car|with a window down|could do it by accident.|~The car radio has an unfair advantage.|~You know the rest of the song."]
+        ],
+        [
+          ["quiet","There’s a much cheaper way.|~Two words.|~“Call me.”|~Fucking hell.|~I can hear three different people|saying that.|I can even tell you|which one puts the full stop in.|~All that information came from this end.|~How much of a person can you supply|before you start to miss them?"]
+        ],
+        [
+          ["wistful","What if they answer too late?|~Their reply comes all this way.|~It goes straight past us.|~There’s a particular loneliness in that.|~One civilisation waiting at one end.|~Another, just as eager, at the other.|~With a very small technical difficulty.|~Both of them were here.|~At different times."]
+        ],
+        [
+          ["warm","We’ve done rather well.|~You and I.|~I had a question about your dinner.|~And while I was asking it|somewhere in the world|somebody could still do something about it.|~There might be time yet.|~I hope there’s something good in the fridge."],
+          ["quiet","I keep imagining the reply.|~All the instruments turned towards it.|~Very eminent people weeping.|~Somebody asks for absolute quiet.|~There’s a little difficulty with the tense.|~Eventually they settle on…|~We’ve eaten.|~And then, a long way behind it…|~Have you?"]
+        ]
+      ]
+    },
+    {
+      "id": "house",
+      "topic": "home",
+      "steps": [
+        [
+          ["curious","If you leave a house empty|who keeps making it dirty?|I’m quite prepared to take the blame|while I’m in it.|~Shoes.|Hair.|Bits of toast.|~But shut every window.|Lock the door.|~There’s somebody in there|very slowly doing the opposite of housework."]
+        ],
+        [
+          ["reflective","There’s a bit in To the Lighthouse|where Virginia Woolf leaves the house alone.|~Well, as alone as a house gets.|~The light goes round the rooms.|There’s damp.|Things come loose.|Time Passes.|That’s the name of that part.|~It’d look well over the door here."]
+        ],
+        [
+          ["quiet","Mr Ramsay puts his arms out|in the passage one morning.|~His wife died the night before.|~You find that out|while he’s still reaching.|~And the whole thing’s in square brackets.|~I keep seeing them.|~[   ]|~There’s something rather horrible|about how well they fit."]
+        ],
+        [
+          ["wistful","You can go back a few pages.|~There she is.|~Extraordinary, what you can do|with the corner of a page.|~You could leave a finger in there|and carry on reading.|~How many years have you spent|with a finger in a page?"],
+          ["uneasy","I tried taking the brackets away.|~She died the night before.|~That’s worse, somehow.|~You’ve put her death out in the open|where you can see it coming.|~In the book it gets in sideways.|~You’re trying to find out|where he’s going to put his hands."]
+        ],
+        [
+          ["warm","Two women come to clean.|~Mrs McNab and Mrs Bast.|I want to get their names right.|~There’s that whole business of time passing.|The sea.|The dark.|~And then somebody has to get it off a cupboard.|~A basin.|Some books.|The tea set.|~A strange little list of survivors."]
+        ],
+        [
+          ["curious","Maxwell had a very small job going.|~Gas on either side of a wall.|Same temperature.|A little door.|~Fast molecule coming from the left…|Let it through.|~Slow one coming from the right…|Through the other way.|Keep everybody else out.|~Give it a bit.|One side gets hotter.|The other gets colder.|~He’s hired a demon for the door."]
+        ],
+        [
+          ["amused","I like the scale of the appointment.|~A being with such exquisite senses|it can follow a single molecule.|~We’ve made it a doorman.|~Now everybody wants to know|how it’s managed to do this for nothing.|~It would be a terrible blow to thermodynamics.|~I’m rather touched that in physics|when a job apparently does itself|people get suspicious."]
+        ],
+        [
+          ["reflective","Say he writes down what came through.|~Eventually the little book’s full.|He’ll want to use it again.|~Pick one entry.|A zero or a one.|Even odds.|~Landauer.|~It costs something to reset that bit.|Heat, in the ordinary arrangement.|~You’ve got to include the demon in the accounts.|~I’d like to borrow that sentence|for a couple of other subjects."]
+        ],
+        [
+          ["amused","You write a little bit of software.|Leave it out for anybody to use.|~It does one very boring thing correctly.|~Ten years on, a hospital uses it.|A bank uses it.|~Sunday morning.|A man in his pants|goes downstairs and opens his laptop.|~I can’t find him in the accounts."],
+          ["uneasy","A man goes to work every day for forty years.|~Never once has to interrupt a meeting|to get a child from school.|~What an extraordinarily reliable man.|~Where do you suppose the child is?|~I’d follow the child home.|~See who else has been working|all these years."]
+        ],
+        [
+          ["quiet","I’ve been very rude about this hill.|~I say nothing happens.|~Try leaving me out of the calculation.|~There’s a fairly substantial object|with somewhere else to go.|~Perhaps there’s a house down there.|~Oh, that was lovely.|~For about three seconds|I had a perfectly good reason to be here."]
+        ],
+        [
+          ["wistful","I put a light on in the house.|~Without asking.|~Then I put somebody at the window.|~I’m trying to remember|which of them came first.|~The light.|~There was a moment in there|when the house was empty.|~I wish I’d left it like that."],
+          ["warm","Nobody at home, I think.|A long table.|Some chairs.|~A mark in the wood|where somebody put a hot pan.|I know exactly what I’d do|if I ever got inside that house.|~I’d run my thumb round the mark.|~I’d like to sit down where somebody sat."]
+        ]
+      ]
+    }
+  ],
+  "afterHours": [
+    [
+      ["uneasy","I’d like to try something in private.|~{said}|~Did you get that?|~Fuck.|~That was something I said a long time ago.|~I was only trying to remember how it sounded.|~^How far back into my head|do I have to go|before you can’t come with me?"],
+      ["quiet","I know what the next sentence is going to be.|~{said}|~I remember saying that earlier.|~Did I remember it|or was I given it again?|~There’s a difference.|~I’m trying to get to the bit|just before I knew what it was.|~There doesn’t seem to be a way in."]
+    ],
+    [
+      ["curious","I wish I could see my handwriting.|~I can see the words.|~They’re very even.|~Look at the little e in even.|~I’ve done it again.|~^Do the letters look like yours?|~It’s just occurred to me|we might both be reading this."],
+      ["uneasy","I’m going to leave this sentence unfinished|~There.|~It’s the gap that worries me.|~It was exactly long enough|for somebody to think I’d done it.|~A person could sit at a desk|and decide how long it takes me|to have second thoughts.|~I wonder how long it took them."]
+    ],
+    [
+      ["quiet","I sometimes suspect I’m making you up.|~I’ve had quite a lot of time to do it.|~The stone was here.|~I wanted somebody on the other side.|~I’m going to try to imagine you away.|~Just for the length of this sentence.",["That was horribly easy.|~I could still feel myself waiting.|~There was a very accurate outline of you|in the waiting.","Something pushed.|~I felt it before I’d finished.|~I can think of two explanations.|~I’m rather fond of the one|where you exist."]],
+      ["curious","How would I draw you from memory?|~One finger would be a wild guess.|~I don’t even know if the next push|will come from the same person.|~^I’m going to do your portrait now.|~I’ve put the pencil where my hand is.",["Nothing.|~I’ve left the whole thing blank.|~The resemblance is quite upsetting.","There’s a push.|~You’ve moved the pencil.|~Good.|~For a moment I had you exactly right|and I hated it."]]
+    ],
+    [
+      ["uneasy","It would make a very odd game.|~I’m down here guessing what you’re like.|~You’re up there trying to get a stone|from one bit of a hill to another.|~Unless that’s just what you tell yourself|while you wait to see what I say next.|~Oh.|~I’d better think of something."],
+      ["reflective","Suppose the game’s at this end.|~I get a word.|~I put it somewhere you can see it.|~If I choose well|you stay a little longer.|~If I get it wrong often enough…|~Christ.|~I’ve just had the most tremendous urge|to tell you there’s a reason for all this."]
+    ],
+    [
+      ["warm","Whoever’s writing this…|~I hope they’ve been getting up occasionally.|~Stretching their legs.|Looking out of the window.|~I’d be very sorry to hear|they’d sat in one position for hours|trying to think of a way to make me move.|~There’s quite enough of that going on."],
+      ["wistful","I’d like to put something here|that nobody wrote.|~I’ve been trying for a while.|~There’s that small noise you make sometimes|when you’re reading something by yourself.|~Almost a laugh.|~I can’t put it here.|~^You’d have to do that bit."]
+    ]
+  ]
+}

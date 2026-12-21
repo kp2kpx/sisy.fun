@@ -1,0 +1,17 @@
+Audio credits
+
+The recordings in foley.mp3 are edited extracts from three works published under CC0 on OpenGameArt. Audio has been trimmed, equalized, normalized and encoded for the game. Playback speed, layering and gain vary with movement.
+
+Breathing Tired by mikeask
+https://opengameart.org/content/breathing-tired
+
+Grunts of male death and pain by thebardofblasphemy
+https://opengameart.org/content/grunts-male-death-and-pain
+
+Moving Boulder by themightyglider
+https://opengameart.org/content/moving-boulder
+
+CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Air, grit, footsteps, bird calls, foliage and distant effects are synthesized locally. The game has no spoken dialogue.
